@@ -1,5 +1,15 @@
 [
   {
+    "title": "Think or Call? Counterfactual Necessity Optimization for Software Agents",
+    "authors": [
+      "Longteng Zhang",
+      "Q. Wang",
+      "S. Shi",
+      "X. Chu"
+    ],
+    "venue": "ICLR, 2027"
+  },
+  {
     "title": "Route-Consistent Adaptation for Stable Quantization of Mixture-of-Experts Models with Theoretical Guarantees",
     "authors": [
       "Longteng Zhang",
